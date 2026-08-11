@@ -1,0 +1,6 @@
+{
+  "name": "Media Multi-Tool Child Safety Shield",
+  "description": "Google Play Child Endangerment & CSAE Policy Compliance Center protecting all Media Multi-Tool apps and websites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
